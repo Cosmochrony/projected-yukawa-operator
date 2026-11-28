@@ -16,7 +16,10 @@ Working paper, v2.2. DOI: [10.5281/zenodo.20767498](https://doi.org/10.5281/zeno
 
 Version 2.2 aligns the statements imported from Q14 with its current contract: the action of the squared residue on a
 single chirality holds on Q14's left-admissible input branch under its explicit hypothesis $E_\Pi \preceq 0$, and is
-carried in this note by [H-Sq]; $C^3_{\mathrm{gen}} \cong \mathrm{Sym}^2(V_{\mathrm{gen}})$ is stated as Q14's supplied
+carried in this note by [H-Sq]; [H-Res] states what it presupposes, since Q14's endomorphism acts trivially on the
+generation factor (an extension acting on that factor, or a restriction map not respecting the tensor factorisation),
+and the positivity of the Yukawa square under [H-Sq] is stated not to supply that identification of carriers;
+$C^3_{\mathrm{gen}} \cong \mathrm{Sym}^2(V_{\mathrm{gen}})$ is stated as Q14's supplied
 model; the continuum hypotheses inherited by the connection are named. The results, which rest on [H-Res] and [H-Sq],
 are unchanged.
 

@@ -12,7 +12,13 @@ $\operatorname{diag}(1, \tfrac12+u, \tfrac12-u)$ of $\mathbb{C}^3_{\mathrm{gen}}
 
 ## Status
 
-Working paper, v2.1. DOI: [10.5281/zenodo.20767498](https://doi.org/10.5281/zenodo.20767498)
+Working paper, v2.2. DOI: [10.5281/zenodo.20767498](https://doi.org/10.5281/zenodo.20767498)
+
+Version 2.2 aligns the statements imported from Q14 with its current contract: the action of the squared residue on a
+single chirality holds on Q14's left-admissible input branch under its explicit hypothesis $E_\Pi \preceq 0$, and is
+carried in this note by [H-Sq]; $C^3_{\mathrm{gen}} \cong \mathrm{Sym}^2(V_{\mathrm{gen}})$ is stated as Q14's supplied
+model; the continuum hypotheses inherited by the connection are named. The results, which rest on [H-Res] and [H-Sq],
+are unchanged.
 
 ## Core Result
 

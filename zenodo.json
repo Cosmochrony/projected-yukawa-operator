@@ -3,5 +3,6 @@
   "web_url": "https://cosmochrony.org/science/fermionic-matter/projected-yukawa-operator/",
   "main_tex": "tex/ProjectedYukawaOperator.tex",
   "zenodo_id": 20767498,
-  "doi": "10.5281/zenodo.20767498"
+  "doi": "10.5281/zenodo.20767498",
+  "notes": "Version 2.2 aligns the statements imported from Q14 with its current contract: the action of the squared residue on a single chirality holds on Q14's left-admissible input branch under its explicit sign hypothesis, and is carried in this note by [H-Sq]; the generation triplet as Sym^2 of the generation doublet is stated as Q14's supplied model; the continuum hypotheses inherited by the connection are named. The Q14 bibliography note is aligned with the programme's, and the bibliography carries the entry updates committed since version 2.1 (concept DOIs of LC-O1 and LC-O3, refreshed uncited entries, titles of O5, O6 2.0, O19 1.3, O22 1.19, O31 and O32 2.0). The results, which rest on [H-Res] and [H-Sq], are unchanged."
 }
